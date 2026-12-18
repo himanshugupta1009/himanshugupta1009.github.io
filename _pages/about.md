@@ -74,6 +74,15 @@ Before my PhD, I earned an M.S. in Computer Science at CU Boulder, where my thes
 </script>
 
 <div>
+<h2 class="section-heading">Open-Source Software</h2>
+<ul>
+  <li><a href="https://github.com/CU-ADCL/HybridAStar.jl"><b>HybridAStar.jl</b></a> · Julia package for Hybrid A* motion planning.</li>
+  <li><a href="https://github.com/CU-ADCL/ProbabilisticRoadMap.jl"><b>ProbabilisticRoadMap.jl</b></a> · Julia package for generating probabilistic roadmaps in user-defined environments.</li>
+  <li><a href="https://github.com/CU-ADCL/ARDESPOT4Robotics.jl"><b>ARDESPOT4Robotics.jl</b></a> · Julia implementation of the AR-DESPOT POMDP solver with parallelized tree expansion for faster online planning.</li>
+</ul>
+</div>
+
+<div>
 <h2 class="section-heading">Writing</h2>
 <ul>
   <li><a href="https://medium.com/correll-lab/building-clip-from-scratch-to-identify-sports-celebrities-7d0502edae3d">Building CLIP from Scratch to Identify Sports Celebrities</a> · Medium, Dec 2024</li>
