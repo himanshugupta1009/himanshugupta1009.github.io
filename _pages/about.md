@@ -118,6 +118,11 @@ Before my PhD, I earned an M.S. in Computer Science at CU Boulder, where my thes
 </ul>
 </div>
 
+<div>
+<h2 class="section-heading">Contact</h2>
+<p>Email is the best way to reach me: <a href="mailto:himanshu.gupta@colorado.edu">himanshu.gupta@colorado.edu</a>. You can also find me on <a href="https://www.linkedin.com/in/himanshu-gupta-363a0aa9">LinkedIn</a>.</p>
+</div>
+
 <style id="section-heading-style">
 h2.section-heading { border-left: 4px solid var(--global-theme-color); padding-left: 0.75rem; line-height: 1.2; margin-top: 2.5rem; margin-bottom: 1.25rem; }
 </style>
