@@ -1,0 +1,29 @@
+# Talks and presentations, newest first. Rendered on the home page (_pages/about.md).
+# Fields: date (display string), venue, title, optional location, url, invited.
+- date: Nov 2026
+  invited: true
+  venue: CU Boulder Robotics Seminar
+  url: https://www.colorado.edu/program/robotics/robotics-seminars
+  title: Efficient Planning among Implicit Spatiotemporal Constraints
+- date: Nov 2026
+  venue: LEAP Workshop, CoRL 2026
+  location: Austin, Texas
+  title: Particle Belief Representations for Reinforcement Learning under Partial Observability
+- date: Oct 2026
+  venue: IROS 2026
+  title: "Beyond Fixed Goal Delivery: Online POMDP Planning for Target Interception in Crowds"
+- date: Oct 2026
+  venue: PhysCollaBot Workshop, IROS 2026
+  title: Scaling and Improving Sampling-Based Multi-Robot Motion Planning with Precomputed Translation-Invariant Edge Bundles
+- date: 2025–2026
+  venue: Skyward Showcase, Smead Aerospace Engineering Sciences, CU Boulder
+  title: Research talks
+- date: May 2024
+  venue: AAMAS 2024 Doctoral Consortium
+  title: Efficient Continuous Space BeliefMDP Solutions for Navigation and Active Sensing
+- date: Jul 2022
+  venue: Robotics Summer Student Seminar, CU Boulder
+  title: Autonomous Navigation in Environments Shared with Humans through POMDP Planning
+- date: May 2022
+  venue: AAMAS 2022
+  title: Intention-Aware Navigation in Crowds with Extended-Space POMDP Planning

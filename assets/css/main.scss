@@ -1,6 +1,7 @@
 ---
 # Only the main Sass file needs front matter (the dashes are enough)
 ---
+
 @charset "utf-8";
 
 /* Built-in Sass modules you’ll likely use across partials */
@@ -10,7 +11,7 @@
 /* Configure your design tokens BEFORE loading any of your partials.
    Make sure `_sass/_variables.scss` declares `$max-content-width: 72rem !default;` */
 @use "variables" with (
-  $max-content-width: {{ site.max_width | default:  "930px" }}
+  $max-content-width: {{site.max_width | default: "930px"}}
 );
 
 /* Your project partials — convert these files to `@use "variables";`
@@ -51,7 +52,12 @@ html[data-theme="dark"] {
 
 body,
 .navbar,
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   font-family: "Libre Franklin", Verdana, Helvetica, sans-serif;
 }
 
@@ -125,4 +131,59 @@ h1, h2, h3, h4, h5, h6 {
 /* Larger base text size (template default is 16px); rem-based sizes scale with it */
 html {
   font-size: 18px;
+}
+
+/* Home page hero: subtitle, keywords line and contact pills (_pages/about.md) */
+.post-header .desc {
+  color: var(--global-text-color-light);
+  font-size: 1rem;
+  margin: 0.25rem 0 0;
+}
+.hero-keywords {
+  color: var(--global-text-color-light);
+  font-size: 0.95rem;
+  margin: 0 0 0.9rem;
+}
+.hero-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0 0 1.5rem;
+}
+.hero-pill {
+  display: inline-block;
+  padding: 0.2rem 0.85rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 999px;
+  font-size: 0.85rem;
+  color: var(--global-text-color) !important;
+  text-decoration: none !important;
+  line-height: 1.6;
+}
+.hero-pill:hover {
+  border-color: var(--global-theme-color);
+  color: var(--global-theme-color) !important;
+}
+
+/* Home page Talks section (_data/talks.yml, _pages/about.md) */
+.talks-table th {
+  width: 20%;
+  white-space: nowrap;
+}
+.talks-table td {
+  padding-bottom: 0.75rem;
+}
+.talk-title {
+  color: var(--global-text-color-light);
+}
+.talk-badge {
+  display: inline-block;
+  padding: 0 0.45rem;
+  margin-right: 0.3rem;
+  border-radius: 4px;
+  background: var(--global-highlight-color);
+  color: var(--global-theme-color);
+  font-size: 0.75rem;
+  font-weight: 600;
+  vertical-align: 0.1em;
 }
