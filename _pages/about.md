@@ -23,15 +23,12 @@ latest_posts:
   enabled: false
 ---
 
-<p class="hero-keywords">POMDP planning · Navigation among people · Active information gathering · Multi-robot motion planning</p>
-
 <div class="hero-links">
   <a class="hero-pill" href="mailto:himanshu.gupta@colorado.edu">Email</a>
   <a class="hero-pill" href="https://scholar.google.com/citations?user=tWrDRswAAAAJ">Google Scholar</a>
   <a class="hero-pill" href="https://github.com/himanshugupta1009">GitHub</a>
   <a class="hero-pill" href="https://www.linkedin.com/in/himanshu-gupta-363a0aa9">LinkedIn</a>
   <a class="hero-pill" href="https://medium.com/@himanshu1009">Medium</a>
-  <a class="hero-pill" href="/assets/pdf/cv.pdf">CV</a>
 </div>
 
 I am a PhD student in Aerospace Engineering at the University of Colorado Boulder, co-advised by Professors [Zachary Sunberg](https://zachary.sunberg.net/) and [Bradley Hayes](https://bradhayes.info/).

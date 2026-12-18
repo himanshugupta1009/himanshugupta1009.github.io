@@ -15,9 +15,12 @@
 - date: Oct 2026
   venue: PhysCollaBot Workshop, IROS 2026
   title: Scaling and Improving Sampling-Based Multi-Robot Motion Planning with Precomputed Translation-Invariant Edge Bundles
-- date: 2025–2026
+- date: Feb 2026
   venue: Skyward Showcase, Smead Aerospace Engineering Sciences, CU Boulder
-  title: Research talks
+  title: "🪁 KiTE-Extend: Exploiting Deja Vu in Multi Robot Motion Planning"
+- date: Feb 2025
+  venue: Skyward Showcase, Smead Aerospace Engineering Sciences, CU Boulder
+  title: Efficient Continuous Space BeliefMDP Solutions for Navigation and Active Sensing
 - date: May 2024
   venue: AAMAS 2024 Doctoral Consortium
   title: Efficient Continuous Space BeliefMDP Solutions for Navigation and Active Sensing

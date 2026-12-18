@@ -133,16 +133,11 @@ html {
   font-size: 18px;
 }
 
-/* Home page hero: subtitle, keywords line and contact pills (_pages/about.md) */
+/* Home page hero: subtitle and contact pills (_pages/about.md) */
 .post-header .desc {
   color: var(--global-text-color-light);
   font-size: 1rem;
-  margin: 0.25rem 0 0;
-}
-.hero-keywords {
-  color: var(--global-text-color-light);
-  font-size: 0.95rem;
-  margin: 0 0 0.9rem;
+  margin: 0.25rem 0 0.9rem;
 }
 .hero-links {
   display: flex;
